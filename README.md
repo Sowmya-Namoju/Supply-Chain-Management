@@ -6,3 +6,5 @@ Excel: Data cleaning, preprocessing, pivot analysis
 SQL: KPI generation, joins, aggregations, stored queries
 Power BI: Interactive dashboards, DAX measures
 Tableau: Visual storytelling and exploratory dashboards
+
+
